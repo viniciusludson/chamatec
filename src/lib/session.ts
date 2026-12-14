@@ -15,8 +15,6 @@ export interface CurrentUser {
   role: UserRole;
 }
 
-// Busca o usuário logado (sessão do Better Auth + perfil salvo no banco).
-// O perfil sempre vem do banco, nunca do cliente.
 export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
   const session = await auth.api.getSession({
     headers: await headers(),
@@ -32,7 +30,6 @@ export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
   return usuario;
 });
 
-// Para páginas: redireciona para o login se não houver sessão.
 export async function requireUser(): Promise<CurrentUser> {
   const usuario = await getCurrentUser();
 
@@ -43,7 +40,7 @@ export async function requireUser(): Promise<CurrentUser> {
   return usuario;
 }
 
-// Para páginas restritas a determinados perfis.
+
 export async function requireRole(roles: UserRole[]): Promise<CurrentUser> {
   const usuario = await requireUser();
 

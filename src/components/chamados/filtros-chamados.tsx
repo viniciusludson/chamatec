@@ -52,7 +52,6 @@ export function FiltrosChamados() {
       params.set(chave, valor);
     }
 
-    // Volta para a primeira página sempre que um filtro mudar.
     params.delete("pagina");
 
     const query = params.toString();
@@ -64,7 +63,6 @@ export function FiltrosChamados() {
 
     if (timer.current) clearTimeout(timer.current);
 
-    // Aguarda o usuário parar de digitar antes de pesquisar.
     timer.current = setTimeout(() => atualizar("busca", valor.trim()), 400);
   }
 

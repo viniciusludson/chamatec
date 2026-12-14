@@ -15,10 +15,6 @@ export const auth = betterAuth({
   databaseHooks: {
     user: {
       create: {
-        // A primeira conta criada no sistema vira ADMINISTRADOR, assim não é
-        // preciso usar o terminal para ter o primeiro acesso. As demais contas
-        // entram como SOLICITANTE (padrão do banco) e só um administrador
-        // consegue alterar perfis.
         after: async (user) => {
           const total = await prisma.user.count();
 

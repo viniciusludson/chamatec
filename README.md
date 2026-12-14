@@ -29,7 +29,7 @@ O sistema possui três tipos de perfil:
 ```bash
 git clone https://github.com/viniciusludson/chamatec.git
 cd chamatec
-```
+```// Técnicos apenas atendem chamados; não abrem novos.
 
 ### 2. Instalar as dependências
 

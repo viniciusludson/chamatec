@@ -1,6 +1,3 @@
-// Constantes e tipos compartilhados entre servidor e cliente.
-// Não importa nada do Prisma para poder ser usado em componentes "use client".
-
 export type UserRole = "ADMIN" | "TECHNICIAN" | "REQUESTER";
 export type TicketStatus = "OPEN" | "IN_PROGRESS" | "DONE";
 export type TicketPriority = "LOW" | "MEDIUM" | "HIGH";

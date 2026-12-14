@@ -22,7 +22,7 @@ export default function NovoChamadoPage() {
 }
 
 async function NovoChamadoContent() {
-  // Técnicos apenas atendem chamados; não abrem novos.
+  
   await requireRole(["ADMIN", "REQUESTER"]);
 
   return (

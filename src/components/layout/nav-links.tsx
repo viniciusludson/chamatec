@@ -8,7 +8,6 @@ import type { UserRole } from "@/lib/chamados";
 
 interface NavLinksProps {
   role: UserRole;
-  // Permite envolver cada link (ex.: SheetClose no menu mobile).
   wrap?: (link: React.ReactElement, key: string) => React.ReactNode;
 }
 

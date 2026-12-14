@@ -6,7 +6,6 @@ interface PaginacaoProps {
   pathname: string;
   paginaAtual: number;
   totalPaginas: number;
-  // Parâmetros de filtro que devem ser mantidos ao trocar de página.
   params: Record<string, string | undefined>;
 }
 

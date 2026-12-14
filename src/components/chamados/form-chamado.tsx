@@ -35,7 +35,7 @@ interface ChamadoInicial {
 
 interface FormChamadoProps {
   chamado?: ChamadoInicial;
-  // Presente apenas para administradores (único perfil que atribui técnico).
+
   tecnicos?: { id: string; name: string }[];
 }
 
